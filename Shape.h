@@ -9,10 +9,15 @@ class Shape
    private:
        string color="white"; 
    public:
-       Shape() {} // default constructor
+       // Shape() {} // default constructor
+       Shape() = default; // default constructor
        Shape(string c) : color(c) {} // constructor with color
        string get_color() { return color; } // getter for color
        void set_color(string c) { color = c; } // setter for color
-       virtual double area() { return 0; } 
+      // virtual double area() = 0; // pure virtual function
+      // public abstract double area(); // java code 
+      // virtual ~Shape() {
+      //      cout << "Shape destructor called" << endl;          
+      // }
 };
 #endif
